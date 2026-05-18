@@ -1,0 +1,12 @@
+# Environments
+.env
+__pycache__/
+*.pyc
+
+# Large Media Files
+ScreenRecording.mp4
+
+# Python virtual environments
+venv/
+env/
+.venv/
